@@ -1,10 +1,10 @@
 {
-  "version": "2.0.10",
-  "build": 210,
-  "release_date": "2026-11-28",
-  "title": "Infinity Player PC v2.0.7",
-  "changelog": "Fixed AudioVault episode streaming so episodes start playing immediately on Enter.",
-  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.0.10/Infinity_Player_Update_v2.0.10.zip",
+  "version": "2.0.13",
+  "build": 213,
+  "release_date": "2026-12-08",
+  "title": "Infinity Player PC v2.0.13",
+  "changelog": "Added Voice & Stereo Audio Recorder (Mic, PC Stereo, Mic+PC Mix, Push-to-Talk, Mic Effects, M4A/MP3/OGG/FLAC/WAV, saved mic persistence) and Universal Website & Direct Link Video/Audio Downloader.",
+  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.0.13/Infinity_Player_Update_v2.0.13.zip",
   "mandatory": false,
   "android": {
     "version": "0.30",
