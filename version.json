@@ -7,13 +7,13 @@
   "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.0.10/Infinity_Player_Update_v2.0.10.zip",
   "mandatory": false,
   "android": {
-    "version": "0.27.14",
-    "build": 64,
-    "release_date": "2026-11-14",
-    "title": "Infinity Player Android Beta 0.27.14",
-    "changelog": "High-Speed 24/7 Dedicated VPS Server Migration (deepaktamang.duckdns.org): Zero cold start delays, instant login, and full SSL encryption.",
-    "download_url": "https://raw.githubusercontent.com/DeepakTamang206/infinity-player-releases/main/Infinity_Player_Android_Beta_0_28.apk",
-    "fallback_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.28/Infinity_Player_Android_Beta_0_28.apk",
+    "version": "0.30",
+    "build": 66,
+    "release_date": "2026-12-08",
+    "title": "Infinity Player Android Beta 0.30",
+    "changelog": "1. Added Voice Recorder and Saved Recordings in the Main Menu. 2. Supports Start, Pause, Resume, Stop, and Preview before saving. 3. Added Output Format (M4A AAC / OGG Opus) and Audio Quality / Bitrate selector (64 to 320 kbps) at 48 kHz. 4. Saved safely in Documents/Infinity Player/Recordings with Play, Rename, Share, and Delete. 5. Fixed local file playback URI handling.",
+    "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.30/Infinity_Player_Android_Beta_0_30.apk",
+    "fallback_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.30/Infinity_Player_Android_Beta_0_30.apk",
     "mandatory": false
   }
 }
