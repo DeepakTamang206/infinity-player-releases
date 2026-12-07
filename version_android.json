@@ -7,13 +7,13 @@
   "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.0.10/Infinity_Player_Update_v2.0.10.zip",
   "mandatory": false,
   "android": {
-    "version": "0.29",
-    "build": 65,
-    "release_date": "2026-11-28",
-    "title": "Infinity Player Android Beta 0.29",
-    "changelog": "1. Fixed AudioVault online streaming duration, seeking, and auto-relogin. 2. Fixed 'Nothing is ready to play' after pause or network switch (auto-reconnects at saved position). 3. Added local backup & auto-restore for favorites, playlists, and categories. 4. Added 7-day inactivity auto-logout and VPS device session auto-restore on reinstall.",
-    "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.29/Infinity_Player_Android_Beta_0_29.apk",
-    "fallback_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.29/Infinity_Player_Android_Beta_0_29.apk",
+    "version": "0.30",
+    "build": 66,
+    "release_date": "2026-12-08",
+    "title": "Infinity Player Android Beta 0.30",
+    "changelog": "1. Added Voice Recorder and Saved Recordings in the Main Menu. 2. Supports Start, Pause, Resume, Stop, and Preview before saving. 3. Added Output Format (M4A AAC / OGG Opus) and Audio Quality / Bitrate selector (64 to 320 kbps) at 48 kHz. 4. Saved safely in Documents/Infinity Player/Recordings with Play, Rename, Share, and Delete. 5. Fixed local file playback URI handling.",
+    "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.30/Infinity_Player_Android_Beta_0_30.apk",
+    "fallback_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.30/Infinity_Player_Android_Beta_0_30.apk",
     "mandatory": false
   }
 }
