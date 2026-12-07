@@ -1,10 +1,10 @@
 {
-  "version": "2.0.13",
-  "build": 213,
+  "version": "2.0.14",
+  "build": 214,
   "release_date": "2026-12-08",
-  "title": "Infinity Player PC v2.0.13",
-  "changelog": "Added Voice & Stereo Audio Recorder (Mic, PC Stereo, Mic+PC Mix, Push-to-Talk, Mic Effects, M4A/MP3/OGG/FLAC/WAV, saved mic persistence) and Universal Website & Direct Link Video/Audio Downloader.",
-  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.0.13/Infinity_Player_Update_v2.0.13.zip",
+  "title": "Infinity Player PC v2.0.14",
+  "changelog": "Fixed TypeError (NoneType has no len()) crash when navigating YouTube or playlist items with missing title metadata.",
+  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.0.14/Infinity_Player_Update_v2.0.14.zip",
   "mandatory": false,
   "android": {
     "version": "0.30",
