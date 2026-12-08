@@ -1,10 +1,10 @@
 {
-  "version": "2.0.14",
-  "build": 214,
+  "version": "2.0.15",
+  "build": 215,
   "release_date": "2026-12-08",
-  "title": "Infinity Player PC v2.0.14",
-  "changelog": "Fixed TypeError (NoneType has no len()) crash when navigating YouTube or playlist items with missing title metadata.",
-  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.0.14/Infinity_Player_Update_v2.0.14.zip",
+  "title": "Infinity Player PC v2.0.15",
+  "changelog": "1. Fixed startup crash (missing winsound.pyd) after OTA update. 2. Fixed AudioVault and YouTube mid-stream drops with transparent byte-range retry and automatic MPV resume at saved position.",
+  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.0.15/Infinity_Player_Update_v2.0.15.zip",
   "mandatory": false,
   "android": {
     "version": "0.30",
