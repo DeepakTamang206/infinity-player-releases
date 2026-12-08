@@ -1,19 +1,19 @@
 {
-  "version": "2.0.15",
-  "build": 215,
+  "version": "2.0.16",
+  "build": 216,
   "release_date": "2026-12-08",
-  "title": "Infinity Player PC v2.0.15",
-  "changelog": "1. Fixed startup crash (missing winsound.pyd) after OTA update. 2. Fixed AudioVault and YouTube mid-stream drops with transparent byte-range retry and automatic MPV resume at saved position.",
-  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.0.15/Infinity_Player_Update_v2.0.15.zip",
+  "title": "Infinity Player PC v2.0.16",
+  "changelog": "1. Added Live Voice Mode (hands-free real-time voice talk with adaptive VAD, VPS STT, Neural TTS, and Space barge-in). 2. Added PC Camera Assistant (Scene, Text OCR, Currency Note Reader, QR/Barcode, Color/Light) and AI Vision & Document Q&A. 3. Added Smart AI App Control (control YouTube, Radio, volume, speed, notes/tasks/reminders, and screens via AI). 4. Overhauled Accessibility Hub: Interactive Document Reader with Bookmarks, true Scanned PDF OCR, AST Calculator, Neural Text-to-MP3, EPUB spine ordering, and Subtitle Transcript reader.",
+  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.0.16/Infinity_Player_Update_v2.0.16.zip",
   "mandatory": false,
   "android": {
-    "version": "0.30",
-    "build": 66,
+    "version": "0.31",
+    "build": 67,
     "release_date": "2026-12-08",
-    "title": "Infinity Player Android Beta 0.30",
-    "changelog": "1. Added Voice Recorder and Saved Recordings in the Main Menu. 2. Supports Start, Pause, Resume, Stop, and Preview before saving. 3. Added Output Format (M4A AAC / OGG Opus) and Audio Quality / Bitrate selector (64 to 320 kbps) at 48 kHz. 4. Saved safely in Documents/Infinity Player/Recordings with Play, Rename, Share, and Delete. 5. Fixed local file playback URI handling.",
-    "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.30/Infinity_Player_Android_Beta_0_30.apk",
-    "fallback_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.30/Infinity_Player_Android_Beta_0_30.apk",
+    "title": "Infinity Player Android Beta 0.31",
+    "changelog": "1. Added Live Voice Mode (hands-free real-time voice talk with adaptive VAD, VPS STT, and barge-in). 2. Added AI Vision & Currency Note Reader (Camera & Gallery) + Ask AI About Document in Reader. 3. Added Smart AI App Control (play YouTube/Radio, control playback/volume/speed, open screens via AI).",
+    "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.31/Infinity_Player_Android_Beta_0_31.apk",
+    "fallback_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.31/Infinity_Player_Android_Beta_0_31.apk",
     "mandatory": false
   }
 }
