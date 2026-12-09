@@ -1,8 +1,8 @@
 {
-  "version": "2.0.20",
-  "build": 220,
-  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.0.20/Infinity_Player_Update_v2.0.20.zip",
-  "notes": "Fix Ask Anything wxAssertionError (m_hDWP) and registration OTP prompt_input NoneType crash.",
+  "version": "2.0.21",
+  "build": 221,
+  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.0.21/Infinity_Player_Update_v2.0.21.zip",
+  "notes": "Fix Ask Anything wxAssertionError (m_hDWP) by using explicit SetSize instead of SetSizerAndFit.",
   "android": {
     "version": "0.33",
     "build": 69,
