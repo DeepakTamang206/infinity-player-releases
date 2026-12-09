@@ -1,8 +1,8 @@
 {
-  "version": "2.0.21",
-  "build": 221,
-  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.0.21/Infinity_Player_Update_v2.0.21.zip",
-  "notes": "Fix Ask Anything wxAssertionError (m_hDWP) by using explicit SetSize instead of SetSizerAndFit.",
+  "version": "2.0.22",
+  "build": 222,
+  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.0.22/Infinity_Player_Update_v2.0.22.zip",
+  "notes": "Suppress non-fatal wxMSW C++ assertions (m_hDWP) across all Windows DPI/screen-reader setups.",
   "android": {
     "version": "0.33",
     "build": 69,
