@@ -1,19 +1,12 @@
 {
-  "version": "2.0.17",
-  "build": 217,
-  "release_date": "2026-12-09",
-  "title": "Infinity Player PC v2.0.17",
-  "changelog": "1. Natural Grok-style AI replies and human-like GF/BF companion tone. 2. Screen-reader symbol sanitizer (removes **, *, #, backticks, emojis). 3. ElevenLabs Studio AI Music & Sound Creator.",
-  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.0.17/Infinity_Player_Update_v2.0.17.zip",
-  "mandatory": false,
+  "version": "2.0.18",
+  "build": 218,
+  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.0.18/Infinity_Player_Update_v2.0.18.zip",
+  "notes": "AI Music Studio upgrades (Hindi-to-English prompt enhancer, 22s/60s/90s duration options, Regenerate, Shayari+Music mix) and Music Presets fix.",
   "android": {
-    "version": "0.32",
-    "build": 68,
-    "release_date": "2026-12-09",
-    "title": "Infinity Player Android Beta 0.32",
-    "changelog": "1. Natural Grok-style AI replies and human-like GF/BF companion tone. 2. Screen-reader symbol sanitizer (removes **, *, #, backticks, emojis). 3. ElevenLabs Studio AI Music & Sound Creator.",
-    "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.32/Infinity_Player_Android_Beta_0_32.apk",
-    "fallback_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.32/Infinity_Player_Android_Beta_0_32.apk",
-    "mandatory": false
+    "version": "0.33",
+    "build": 69,
+    "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.33/Infinity_Player_Android_Beta_0_33.apk",
+    "notes": "Added new AI Music Studio presets."
   }
 }
