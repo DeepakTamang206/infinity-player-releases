@@ -1,8 +1,8 @@
 {
-  "version": "2.0.18",
-  "build": 218,
-  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.0.18/Infinity_Player_Update_v2.0.18.zip",
-  "notes": "AI Music Studio upgrades (Hindi-to-English prompt enhancer, 22s/60s/90s duration options, Regenerate, Shayari+Music mix) and Music Presets fix.",
+  "version": "2.0.19",
+  "build": 219,
+  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.0.19/Infinity_Player_Update_v2.0.19.zip",
+  "notes": "Fix crash error dialog truncation so full error type and traceback tail are visible.",
   "android": {
     "version": "0.33",
     "build": 69,
