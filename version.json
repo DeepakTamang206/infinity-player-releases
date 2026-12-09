@@ -1,8 +1,8 @@
 {
-  "version": "2.0.22",
-  "build": 222,
-  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.0.22/Infinity_Player_Update_v2.0.22.zip",
-  "notes": "Suppress non-fatal wxMSW C++ assertions (m_hDWP) across all Windows DPI/screen-reader setups.",
+  "version": "2.0.23",
+  "build": 223,
+  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.0.23/Infinity_Player_Update_v2.0.23.zip",
+  "notes": "Added Continue/New/Saved Chats hubs for Story, Ask, Chat, GF & BF Companions; upgraded Story mode to pure long novel prose without sound-cue clutter; upgraded GF/BF Companion to warm romantic human tone.",
   "android": {
     "version": "0.33",
     "build": 69,
