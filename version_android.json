@@ -7,13 +7,13 @@
   "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.0.17/Infinity_Player_Update_v2.0.17.zip",
   "mandatory": false,
   "android": {
-    "version": "0.32",
-    "build": 68,
-    "release_date": "2026-12-09",
-    "title": "Infinity Player Android Beta 0.32",
-    "changelog": "1. Natural Grok-style AI replies and human-like GF/BF companion tone. 2. Screen-reader symbol sanitizer (removes **, *, #, backticks, emojis). 3. ElevenLabs Studio AI Music & Sound Creator.",
-    "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.32/Infinity_Player_Android_Beta_0_32.apk",
-    "fallback_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.32/Infinity_Player_Android_Beta_0_32.apk",
+    "version": "0.34",
+    "build": 70,
+    "release_date": "2026-12-13",
+    "title": "Infinity Player Android Beta 0.34",
+    "changelog": "1. Recorder controls stay in place after Start, so TalkBack does not re-read the full menu. 2. Recorder and Live Voice microphone permissions are handled separately. 3. RTF text reading is improved. 4. Removed an outdated updater fallback. 5. Fixed Android UI startup after Exit.",
+    "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.34/Infinity_Player_Android_Beta_0_34.apk",
+    "fallback_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.34/Infinity_Player_Android_Beta_0_34.apk",
     "mandatory": false
   }
 }
