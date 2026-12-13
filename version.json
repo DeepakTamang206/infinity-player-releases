@@ -1,8 +1,8 @@
 {
-  "version": "2.0.25",
-  "build": 225,
-  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.0.25/Infinity_Player_Update_v2.0.25.zip",
-  "notes": "Silent YouTube Spacebar details loading and Windows Open-With media playback support.",
+  "version": "2.0.26",
+  "build": 226,
+  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.0.26/Infinity_Player_Update_v2.0.26.zip",
+  "notes": "Auto-register Infinity Player.exe in Windows Open With and support single-instance IPC media playback.",
   "android": {
     "version": "0.35",
     "build": 71,
