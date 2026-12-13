@@ -1,12 +1,12 @@
 {
-  "version": "2.0.24",
-  "build": 224,
-  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.0.24/Infinity_Player_Update_v2.0.24.zip",
-  "notes": "Fix PC YouTube result details and Space handling.",
+  "version": "2.0.25",
+  "build": 225,
+  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.0.25/Infinity_Player_Update_v2.0.25.zip",
+  "notes": "Silent YouTube Spacebar details loading and Windows Open-With media playback support.",
   "android": {
-    "version": "0.34",
-    "build": 70,
-    "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.34/Infinity_Player_Android_Beta_0_34.apk",
-    "notes": "Fix Android recorder accessibility."
+    "version": "0.35",
+    "build": 71,
+    "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.35/Infinity_Player_Android_Beta_0_35.apk",
+    "notes": "Added Default PDF/Document Reader and Default Music/Video Player intent filters."
   }
 }
