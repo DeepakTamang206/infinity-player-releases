@@ -2,12 +2,11 @@
   "version": "2.0.24",
   "build": 224,
   "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.0.24/Infinity_Player_Update_v2.0.24.zip",
-  "notes": "Fixed Space handling on YouTube results, channel uploads and playlist tracks. Space loads and reads public metadata in the background, including channel subscribers, total videos and total views, plus individual video likes when available. YouTube does not provide a public channel-wide total likes count.",
+  "notes": "Fix PC YouTube result details and Space handling.",
   "android": {
-    "version": "0.33",
-    "build": 69,
-    "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.33/Infinity_Player_Android_Beta_0_33.apk",
-    "notes": "Added new AI Music Studio presets."
-  },
-  "release_date": "2026-12-13"
+    "version": "0.34",
+    "build": 70,
+    "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.34/Infinity_Player_Android_Beta_0_34.apk",
+    "notes": "Fix Android recorder accessibility."
+  }
 }
