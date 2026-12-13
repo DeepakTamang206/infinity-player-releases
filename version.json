@@ -1,8 +1,8 @@
 {
-  "version": "2.0.30",
-  "build": 230,
-  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.0.30/Infinity_Player_Update_v2.0.30.zip",
-  "notes": "Fix Spacebar replay when a track finishes and prevent idle play/pause desync across all players.",
+  "version": "2.0.31",
+  "build": 231,
+  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.0.31/Infinity_Player_Update_v2.0.31.zip",
+  "notes": "Ensure Windows Open With registers Infinity Player.exe (never python.exe) and use CallLater(350) for reliable external file playback.",
   "android": {
     "version": "0.35",
     "build": 71,
