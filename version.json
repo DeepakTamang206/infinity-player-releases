@@ -1,8 +1,8 @@
 {
-  "version": "2.0.26",
-  "build": 226,
-  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.0.26/Infinity_Player_Update_v2.0.26.zip",
-  "notes": "Auto-register Infinity Player.exe in Windows Open With and support single-instance IPC media playback.",
+  "version": "2.0.27",
+  "build": 227,
+  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.0.27/Infinity_Player_Update_v2.0.27.zip",
+  "notes": "Added OpenWithProgids + FriendlyAppName for Windows Open With and disabled Escape key during external media playback (use Alt+F4 to close).",
   "android": {
     "version": "0.35",
     "build": 71,
