@@ -1,8 +1,8 @@
 {
-  "version": "2.0.29",
-  "build": 229,
-  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.0.29/Infinity_Player_Update_v2.0.29.zip",
-  "notes": "Register Infinity Player PC in Windows Settings -> Default Apps (RegisteredApplications + Capabilities).",
+  "version": "2.0.30",
+  "build": 230,
+  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.0.30/Infinity_Player_Update_v2.0.30.zip",
+  "notes": "Fix Spacebar replay when a track finishes and prevent idle play/pause desync across all players.",
   "android": {
     "version": "0.35",
     "build": 71,
