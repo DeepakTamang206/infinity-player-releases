@@ -1,12 +1,21 @@
 {
-  "version": "2.0.31",
-  "build": 231,
-  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.0.31/Infinity_Player_Update_v2.0.31.zip",
-  "notes": "Ensure Windows Open With registers Infinity Player.exe (never python.exe) and use CallLater(350) for reliable external file playback.",
+  "version": "2.0.34",
+  "build": 234,
+  "release_date": "2026-12-17",
+  "title": "Infinity Player PC v2.0.34",
+  "changelog": "Spacebar details across all media sections, YouTube Music direct connection, YouTube live streams and chronological channel sorting, Audioboom fixes, Clear Cache and Free RAM in Main Menu, and slimmed Nuitka bundle.",
+  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.0.34/Infinity_Player_Update_v2.0.34.zip",
+  "notes": "Spacebar details across all media sections, YouTube Music direct connection, YouTube live streams and chronological channel sorting, Audioboom fixes, Clear Cache and Free RAM in Main Menu, and slimmed Nuitka bundle.",
+  "mandatory": false,
   "android": {
-    "version": "0.35",
-    "build": 71,
-    "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.35/Infinity_Player_Android_Beta_0_35.apk",
-    "notes": "Added Default PDF/Document Reader and Default Music/Video Player intent filters."
+    "version": "0.36",
+    "build": 72,
+    "release_date": "2026-12-17",
+    "title": "Infinity Player Android Beta 0.36",
+    "changelog": "Online Television menu matching PC categories (Hindi, English, News, Music, Sports, Search), Clear Cache and Free RAM in Main Menu, and cleaner YouTube metadata announcements.",
+    "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.36/Infinity_Player_Android_Beta_0_36.apk",
+    "fallback_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.36/Infinity_Player_Android_Beta_0_36.apk",
+    "notes": "Online Television menu matching PC categories (Hindi, English, News, Music, Sports, Search), Clear Cache and Free RAM in Main Menu, and cleaner YouTube metadata announcements.",
+    "mandatory": false
   }
 }
