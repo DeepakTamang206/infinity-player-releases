@@ -10,14 +10,14 @@
   "notes": "Utilities below Infinity AI, merged Chat & Live Search, Sarvam AI natural Indian voices, upgraded Companion, and Live Voice improvements.",
   "mandatory": false,
   "android": {
-    "version": "0.39",
-    "build": 75,
+    "version": "0.40",
+    "build": 76,
     "release_date": "2026-12-20",
-    "title": "Infinity Player Android Beta 0.39",
-    "changelog": "Utilities moved directly below Infinity AI; merged Chat & Live Search (Ask Anything); Sarvam AI bulbul:v3 10 natural Indian Hindi/Hinglish voices via VPS; Companion custom name (blank default), real nok-jhok/emotion prompt, strict Hindi gender grammar, varied reply length, token sanitizer; Live Voice 3.0s silence gap + 35s max speech + direct shortcut in Companion menu.",
-    "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.39/Infinity_Player_Android_Beta_0_39.apk",
-    "fallback_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.39/Infinity_Player_Android_Beta_0_39.apk",
-    "notes": "Utilities below Infinity AI, merged Chat & Live Search, Sarvam AI natural Indian voices, upgraded Companion, and Live Voice improvements.",
+    "title": "Infinity Player Android Beta 0.40",
+    "changelog": "Added Change Voice (10 Sarvam AI bulbul:v3 natural Indian Hindi/Hinglish voices + Offline TTS) and Live Voice Mode button directly inside every AI chat screen (Ask Anything, Story Studio, Free Chat, Companion) and inside Infinity AI Settings; cleaned TalkBack labels (zero emojis).",
+    "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.40/Infinity_Player_Android_Beta_0_40.apk",
+    "fallback_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.40/Infinity_Player_Android_Beta_0_40.apk",
+    "notes": "Change Voice (Sarvam AI) and Live Voice Mode in all AI chat screens and Infinity AI Settings.",
     "mandatory": false
   }
 }
