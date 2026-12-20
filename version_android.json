@@ -10,9 +10,9 @@
   "notes": "Utilities below Infinity AI, merged Chat & Live Search, Sarvam AI natural Indian voices, upgraded Companion, and Live Voice improvements.",
   "mandatory": false,
   "android": {
-    "version": "0.42",
-    "build": 78,
-    "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.42/Infinity_Player_Android_Beta_0_42.apk",
-    "changelog": "Fixed Live Voice TalkBack unlabeled controls and Back navigation freeze by adding accessible labels and moving the live recording loop to a dedicated daemon thread."
+    "version": "0.43",
+    "build": 79,
+    "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.43/Infinity_Player_Android_Beta_0_43.apk",
+    "changelog": "Fixed TalkBack interrupting Live Voice chat by suppressing automatic announcements and live region events on the status and transcript views."
   }
 }
