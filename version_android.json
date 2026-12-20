@@ -10,14 +10,9 @@
   "notes": "Utilities below Infinity AI, merged Chat & Live Search, Sarvam AI natural Indian voices, upgraded Companion, and Live Voice improvements.",
   "mandatory": false,
   "android": {
-    "version": "0.41",
-    "build": 77,
-    "release_date": "2026-12-20",
-    "title": "Infinity Player Android Beta 0.41",
-    "changelog": "Live Voice Mode now opens a menu (Start Live Voice Conversation / Choose Natural AI Voice) instead of jumping straight into the mic. Added Live Voice Mode and Change Voice (10 Sarvam AI bulbul:v3 voices + Offline TTS) to Chat & Live Search (Ask Anything), all chat screens, Companion menu, and Infinity AI Settings.",
-    "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.41/Infinity_Player_Android_Beta_0_41.apk",
-    "fallback_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.41/Infinity_Player_Android_Beta_0_41.apk",
-    "notes": "Live Voice Mode menu + Change Voice (Sarvam AI) in Ask Anything, all chat screens, Companion, and Settings.",
-    "mandatory": false
+    "version": "0.42",
+    "build": 78,
+    "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.42/Infinity_Player_Android_Beta_0_42.apk",
+    "changelog": "Fixed Live Voice TalkBack unlabeled controls and Back navigation freeze by adding accessible labels and moving the live recording loop to a dedicated daemon thread."
   }
 }
