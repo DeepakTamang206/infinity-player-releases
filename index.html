@@ -205,7 +205,7 @@
           <article class="card">
             <h3>Infinity Suite for Windows PC</h3>
             <p id="pc-version-text">Version 2.1.1 (Build 240)</p>
-            <p id="pc-changelog-text">Full Infinity Suite release with Infinity Suite.exe, clean updater, and automatic data migration.</p>
+            <p id="pc-changelog-text">Fast, keyboard-first desktop edition with NVDA and JAWS support, media playback, Infinity AI, and everyday tools.</p>
             <p class="meta">Extract the zip file and run Infinity Suite.exe.</p>
             <p>
               <a id="pc-download-link" class="btn btn-primary" href="https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.1.1/Infinity_Suite_Full_v2.1.1.zip">
@@ -217,7 +217,7 @@
           <article class="card">
             <h3>Infinity Suite for Android</h3>
             <p id="android-version-text">Version 0.46 (Build 82)</p>
-            <p id="android-changelog-text">Native Android edition with TalkBack support, Live Voice Mode, and built-in auto-updater.</p>
+            <p id="android-changelog-text">Native Android edition with TalkBack support, Live Voice Mode, and built-in in-app updates.</p>
             <p class="meta">Install the APK on Android 12 or newer. Future updates install inside Settings.</p>
             <p>
               <a id="android-download-link" class="btn btn-secondary" href="https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.46/Infinity_Suite_Android_0_46.apk">
@@ -304,7 +304,6 @@
           if (data.version && data.download_url) {
             var pcVer = "Version " + data.version + (data.build ? " (Build " + data.build + ")" : "");
             document.getElementById("pc-version-text").textContent = pcVer;
-            if (data.changelog) document.getElementById("pc-changelog-text").textContent = data.changelog;
             var pcUrl = data.full_download_url || data.download_url;
             document.getElementById("pc-download-link").href = pcUrl;
             document.getElementById("hero-pc-btn").href = pcUrl;
@@ -314,7 +313,6 @@
             var a = data.android;
             var aVer = "Version " + a.version + (a.build ? " (Build " + a.build + ")" : "");
             document.getElementById("android-version-text").textContent = aVer;
-            if (a.changelog) document.getElementById("android-changelog-text").textContent = a.changelog;
             document.getElementById("android-download-link").href = a.download_url;
             document.getElementById("hero-android-btn").href = a.download_url;
             document.getElementById("hero-android-btn").textContent = "Download for Android (v" + a.version + ")";
