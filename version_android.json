@@ -10,9 +10,9 @@
   "notes": "Utilities below Infinity AI, merged Chat & Live Search, Sarvam AI natural Indian voices, upgraded Companion, and Live Voice improvements.",
   "mandatory": false,
   "android": {
-    "version": "0.45",
-    "build": 81,
-    "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.45/Infinity_Player_Android_Beta_0_45.apk",
-    "changelog": "Fixed Live Voice reopening the mic while Sarvam AI voice is still playing by including sarvamPlaying/sarvamPlayer.isPlaying() in InfinityAi.isSpeaking()."
+    "version": "0.46",
+    "build": 82,
+    "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.46/Infinity_Suite_Android_0_46.apk",
+    "changelog": "Rebranded Infinity Player Android to Infinity Suite (app name, menus, update messages, and download/document folders)."
   }
 }
