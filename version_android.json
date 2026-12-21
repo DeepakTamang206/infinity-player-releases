@@ -10,9 +10,9 @@
   "notes": "Utilities below Infinity AI, merged Chat & Live Search, Sarvam AI natural Indian voices, upgraded Companion, and Live Voice improvements.",
   "mandatory": false,
   "android": {
-    "version": "0.46",
-    "build": 82,
-    "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.46/Infinity_Suite_Android_0_46.apk",
-    "changelog": "Rebranded Infinity Player Android to Infinity Suite (app name, menus, update messages, and download/document folders)."
+    "version": "0.47",
+    "build": 83,
+    "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.47/Infinity_Suite_Android_0_47.apk",
+    "changelog": "Simplified Android app label to Infinity Suite."
   }
 }
