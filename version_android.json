@@ -1,12 +1,12 @@
 {
-  "version": "2.1.1",
-  "build": 240,
+  "version": "2.1.2",
+  "build": 241,
   "min_patch_build": 234,
   "release_date": "2026-12-20",
   "title": "Infinity Player PC v2.0.38",
-  "changelog": "Full Infinity Suite PC v2.1.1 release with clean bin/cv2/old-exe updater cleanup, automatic install-folder rename to Infinity Suite, and Local\\Infinity Player to Local\\Infinity Suite migration.",
-  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.1.1/Infinity_Suite_Full_v2.1.1.zip",
-  "full_download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.1.1/Infinity_Suite_Full_v2.1.1.zip",
+  "changelog": "Added Start Live Voice Call across Ask Anything, Story/Novel, and Companion modes using each mode's saved voice.",
+  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.1.2/Infinity_Suite_Full_v2.1.2.zip",
+  "full_download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.1.2/Infinity_Suite_Full_v2.1.2.zip",
   "notes": "Utilities below Infinity AI, merged Chat & Live Search, Sarvam AI natural Indian voices, upgraded Companion, and Live Voice improvements.",
   "mandatory": false,
   "android": {
