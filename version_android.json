@@ -4,9 +4,9 @@
   "min_patch_build": 234,
   "release_date": "2026-12-20",
   "title": "Infinity Player PC v2.0.38",
-  "changelog": "Rebranded Infinity Player PC to Infinity Suite with safe one-time auto-migration for LOCAL_APP_DATA and Documents\\Recordings folders.",
-  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.1.0/Infinity_Player_Update_v2.1.0.zip",
-  "full_download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.0.35/Infinity_Player_Full_v2.0.35.zip",
+  "changelog": "Full Infinity Suite PC v2.1.0 release with Infinity Suite.exe, Infinity Suite folder, and safe Local\\Infinity Player to Local\\Infinity Suite migration.",
+  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.1.0/Infinity_Suite_Full_v2.1.0.zip",
+  "full_download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.1.0/Infinity_Suite_Full_v2.1.0.zip",
   "notes": "Utilities below Infinity AI, merged Chat & Live Search, Sarvam AI natural Indian voices, upgraded Companion, and Live Voice improvements.",
   "mandatory": false,
   "android": {
