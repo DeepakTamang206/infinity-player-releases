@@ -1,11 +1,11 @@
 {
-  "version": "2.1.4",
-  "build": 243,
+  "version": "2.1.5",
+  "build": 244,
   "min_patch_build": 241,
   "release_date": "2026-12-23",
-  "title": "Infinity Suite PC 2.1.4",
-  "changelog": "Fixed saved Windows login recovery and safe encrypted session storage. Temporary verification failures retry automatically.",
-  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.1.4/Infinity_Suite_Update_v2.1.4.zip",
+  "title": "Infinity Suite PC 2.1.5",
+  "changelog": "Keep verified logins active during temporary network failures and window changes. Updated login wording to Infinity Suite.",
+  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.1.5/Infinity_Suite_Update_v2.1.5.zip",
   "full_download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.1.2/Infinity_Suite_Full_v2.1.2.zip",
   "notes": "Small PC update for builds 241 and newer. Older builds receive the 2.1.2 full package first.",
   "mandatory": false,
@@ -17,6 +17,6 @@
     "sha256": "5698e56f45a255c29a134649555afc1133d1d48ff6366c4c5b8ffa96b3750fee",
     "fallback_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.51/Infinity_Suite_Android_0_51.apk"
   },
-  "sha256": "fa1df2c1b62a6873f8ca896a48aef121f7a59afabcb287ab3c7d8339f6b9af30",
+  "sha256": "466304efca5b413cbb31c8eb80f4299832a2d5e195056dbea763d41220c8065d",
   "full_sha256": "4ca7e28c98d91ddac0300cf34d4b8c59e00f44bc52a264c3bbdc0a8fd44ea322"
 }
