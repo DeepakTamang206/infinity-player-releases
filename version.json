@@ -1,13 +1,13 @@
 {
-  "version": "2.1.3",
-  "build": 242,
+  "version": "2.1.4",
+  "build": 243,
   "min_patch_build": 241,
-  "release_date": "2026-12-12",
-  "title": "Infinity Suite PC 2.1.3",
-  "changelog": "Fixed password entry and eight-character minimum for account creation and reset. Improved account session checks.",
-  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.1.3/Infinity_Suite_Update_v2.1.3.zip",
+  "release_date": "2026-12-23",
+  "title": "Infinity Suite PC 2.1.4",
+  "changelog": "Fixed saved Windows login recovery and safe encrypted session storage. Temporary verification failures retry automatically.",
+  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.1.4/Infinity_Suite_Update_v2.1.4.zip",
   "full_download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.1.2/Infinity_Suite_Full_v2.1.2.zip",
-  "notes": "Small update for PC build 241. Older builds receive the 2.1.2 full package first, then the 2.1.3 update.",
+  "notes": "Small PC update for builds 241 and newer. Older builds receive the 2.1.2 full package first.",
   "mandatory": false,
   "android": {
     "version": "0.50",
@@ -16,6 +16,6 @@
     "changelog": "Improved saved login recovery and Keystore handling. Temporary connection failures retry the saved login automatically.",
     "sha256": "d688df2d31bdd7992bd913808eb8f183023ecb0212b370209754245425a0c420"
   },
-  "sha256": "071308fbc98af754ae0c0b4b455bc1dea4f6f75d9c0fb1f235048f4684892ffb",
+  "sha256": "fa1df2c1b62a6873f8ca896a48aef121f7a59afabcb287ab3c7d8339f6b9af30",
   "full_sha256": "4ca7e28c98d91ddac0300cf34d4b8c59e00f44bc52a264c3bbdc0a8fd44ea322"
 }
