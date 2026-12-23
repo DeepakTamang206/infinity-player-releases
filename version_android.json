@@ -10,11 +10,12 @@
   "notes": "Small PC update for builds 241 and newer. Older builds receive the 2.1.2 full package first.",
   "mandatory": false,
   "android": {
-    "version": "0.50",
-    "build": 86,
-    "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.50/Infinity_Suite_Android_0_50.apk",
-    "changelog": "Improved saved login recovery and Keystore handling. Temporary connection failures retry the saved login automatically.",
-    "sha256": "d688df2d31bdd7992bd913808eb8f183023ecb0212b370209754245425a0c420"
+    "version": "0.51",
+    "build": 87,
+    "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.51/Infinity_Suite_Android_0_51.apk",
+    "changelog": "Keep verified sessions active during temporary connection failures and app switching. Updated login wording to Infinity Suite.",
+    "sha256": "5698e56f45a255c29a134649555afc1133d1d48ff6366c4c5b8ffa96b3750fee",
+    "fallback_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.51/Infinity_Suite_Android_0_51.apk"
   },
   "sha256": "fa1df2c1b62a6873f8ca896a48aef121f7a59afabcb287ab3c7d8339f6b9af30",
   "full_sha256": "4ca7e28c98d91ddac0300cf34d4b8c59e00f44bc52a264c3bbdc0a8fd44ea322"
