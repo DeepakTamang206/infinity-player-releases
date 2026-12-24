@@ -1,22 +1,22 @@
 {
-  "version": "2.1.5",
-  "build": 244,
+  "version": "2.1.6",
+  "build": 245,
   "min_patch_build": 241,
   "release_date": "2026-12-23",
-  "title": "Infinity Suite PC 2.1.5",
-  "changelog": "Keep verified logins active during temporary network failures and window changes. Updated login wording to Infinity Suite.",
-  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.1.5/Infinity_Suite_Update_v2.1.5.zip",
+  "title": "Infinity Suite PC 2.1.6",
+  "changelog": "Restore saved login when opening the app offline. Keep signed in through temporary internet failures. Login wording now says Infinity Suite.",
+  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.1.6/Infinity_Suite_Update_v2.1.6.zip",
   "full_download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.1.2/Infinity_Suite_Full_v2.1.2.zip",
   "notes": "Small PC update for builds 241 and newer. Older builds receive the 2.1.2 full package first.",
   "mandatory": false,
   "android": {
-    "version": "0.51",
-    "build": 87,
-    "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.51/Infinity_Suite_Android_0_51.apk",
-    "changelog": "Keep verified sessions active during temporary connection failures and app switching. Updated login wording to Infinity Suite.",
-    "sha256": "5698e56f45a255c29a134649555afc1133d1d48ff6366c4c5b8ffa96b3750fee",
-    "fallback_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.51/Infinity_Suite_Android_0_51.apk"
+    "version": "0.52",
+    "build": 88,
+    "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.52/Infinity_Suite_Android_0_52.apk",
+    "changelog": "Restore saved login when opening the app offline. Keep signed in through temporary internet failures and retry server checks in the background.",
+    "sha256": "afd4e4d55dfc0325223d071cf244ff4d0c1332298fa537a08049b8368a647cc2",
+    "fallback_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.52/Infinity_Suite_Android_0_52.apk"
   },
-  "sha256": "466304efca5b413cbb31c8eb80f4299832a2d5e195056dbea763d41220c8065d",
+  "sha256": "8f898b4d2b88b9ab9a2d7ccf2d7e4ddf37754325b1670f1ebcd9aa43a4d8861b",
   "full_sha256": "4ca7e28c98d91ddac0300cf34d4b8c59e00f44bc52a264c3bbdc0a8fd44ea322"
 }
