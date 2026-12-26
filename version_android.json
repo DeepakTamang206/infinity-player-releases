@@ -10,12 +10,10 @@
   "notes": "Small PC update for builds 241 and newer. Older builds receive the 2.1.2 full package first.",
   "mandatory": false,
   "android": {
-    "version": "0.52",
-    "build": 88,
-    "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.52/Infinity_Suite_Android_0_52.apk",
-    "changelog": "Restore saved login when opening the app offline. Keep signed in through temporary internet failures and retry server checks in the background.",
-    "sha256": "afd4e4d55dfc0325223d071cf244ff4d0c1332298fa537a08049b8368a647cc2",
-    "fallback_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.52/Infinity_Suite_Android_0_52.apk"
+    "version": "0.53",
+    "build": 89,
+    "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.53/Infinity_Suite_Android_0_53.apk",
+    "changelog": "Fixed regional YouTube search (uses device country instead of hardcoded US), added directSearch fallback for exact next-episode playback, and ensured copyLink/saveFavorite return the real YouTube/YouTube Music URL."
   },
   "sha256": "8f898b4d2b88b9ab9a2d7ccf2d7e4ddf37754325b1670f1ebcd9aa43a4d8861b",
   "full_sha256": "4ca7e28c98d91ddac0300cf34d4b8c59e00f44bc52a264c3bbdc0a8fd44ea322"
