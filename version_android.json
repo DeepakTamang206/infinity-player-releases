@@ -2,8 +2,8 @@
   "version": "2.1.7",
   "build": 246,
   "min_patch_build": 241,
-  "release_date": "2026-12-23",
-  "title": "Infinity Suite PC 2.1.6",
+  "release_date": "2026-12-28",
+  "title": "Infinity Suite PC 2.1.7",
   "changelog": "Silent loading screen, faster yt-dlp/mpv startup & seeking, new seek shortcuts, Q Quality selector, real P Audio Output Devices, I/J/O/X/Z/E/F1-F5 shortcuts, Hubhopper fix, CHANGELOG.txt and What's New dialog.",
   "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.1.7/Infinity_Suite_Update_v2.1.7.zip",
   "full_download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.1.7/Infinity_Suite_Full_v2.1.7.zip",
@@ -16,6 +16,6 @@
     "changelog": "Added Media Info & Description dialog, Refresh Stream (exact position), Copy Timestamp, and Open in Browser to Android player controls."
   },
   "sha256": "0408f3e6c92dc62e041521a62fe2b7d02fe7c8415892115ebd71bfcc0d9eba3f",
-  "full_sha256": "4ca7e28c98d91ddac0300cf34d4b8c59e00f44bc52a264c3bbdc0a8fd44ea322",
+  "full_sha256": "69d9ff51c5fae6868f523f869767838e58a7cef883c671cb317e5e69b3115e69",
   "checksum": "0408f3e6c92dc62e041521a62fe2b7d02fe7c8415892115ebd71bfcc0d9eba3f"
 }
