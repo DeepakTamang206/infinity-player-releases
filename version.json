@@ -15,6 +15,7 @@
     "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.54/Infinity_Suite_Android_0_54.apk",
     "changelog": "Added Media Info & Description dialog, Refresh Stream (exact position), Copy Timestamp, and Open in Browser to Android player controls."
   },
-  "sha256": "8f898b4d2b88b9ab9a2d7ccf2d7e4ddf37754325b1670f1ebcd9aa43a4d8861b",
-  "full_sha256": "4ca7e28c98d91ddac0300cf34d4b8c59e00f44bc52a264c3bbdc0a8fd44ea322"
+  "sha256": "0408f3e6c92dc62e041521a62fe2b7d02fe7c8415892115ebd71bfcc0d9eba3f",
+  "full_sha256": "4ca7e28c98d91ddac0300cf34d4b8c59e00f44bc52a264c3bbdc0a8fd44ea322",
+  "checksum": "0408f3e6c92dc62e041521a62fe2b7d02fe7c8415892115ebd71bfcc0d9eba3f"
 }
