@@ -1,11 +1,11 @@
 {
-  "version": "2.1.8",
-  "build": 247,
+  "version": "2.1.9",
+  "build": 248,
   "min_patch_build": 241,
   "release_date": "2026-12-28",
-  "title": "Infinity Suite PC 2.1.8",
-  "changelog": "Improved Login, OTP, and Password Reset flows with 3 OTP attempts, pre-filled email on wrong password, and clean re-prompts for short or mismatched passwords.",
-  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.1.8/Infinity_Suite_Update_v2.1.8.zip",
+  "title": "Infinity Suite PC 2.1.9",
+  "changelog": "Fixed Windows Open With / Default Apps registry entries to use Infinity Suite and auto-clean legacy Infinity Player entries.",
+  "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.1.9/Infinity_Suite_Update_v2.1.9.zip",
   "full_download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.1.7/Infinity_Suite_Full_v2.1.7.zip",
   "notes": "Small PC update for builds 241 and newer. Older builds receive the 2.1.2 full package first.",
   "mandatory": false,
@@ -15,7 +15,7 @@
     "download_url": "https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.54/Infinity_Suite_Android_0_54.apk",
     "changelog": "Added Media Info & Description dialog, Refresh Stream (exact position), Copy Timestamp, and Open in Browser to Android player controls."
   },
-  "sha256": "1620ba80ba27bf311872a89731cc2e1bc106e3e5b77ebbc1ae504dfb4d3df673",
+  "sha256": "94a21313b68a9b2939b6f2f4d48df2a35e4b1d53a8ff93f8920a3a5dee30c9ce",
   "full_sha256": "69d9ff51c5fae6868f523f869767838e58a7cef883c671cb317e5e69b3115e69",
-  "checksum": "1620ba80ba27bf311872a89731cc2e1bc106e3e5b77ebbc1ae504dfb4d3df673"
+  "checksum": "94a21313b68a9b2939b6f2f4d48df2a35e4b1d53a8ff93f8920a3a5dee30c9ce"
 }
